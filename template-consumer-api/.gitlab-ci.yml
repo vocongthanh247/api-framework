@@ -3,7 +3,7 @@ include:
     ref: 'v1.3.0'
     file: '/ci/security.gitlab-ci.yml'
 
-image: maven:3.9-eclipse-temurin-17
+image: maven:3.9-eclipse-temurin-21
 
 stages:
   - validate

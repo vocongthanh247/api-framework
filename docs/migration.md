@@ -5,7 +5,7 @@
 1. Rotate the exposed GitLab token, Cloudflare cookie and XSRF token.
 2. Run secret scanning over Git history.
 3. Create a reproducible baseline commit for each consumer project.
-4. Pin JDK 17 for Maven and CI.
+4. Pin JDK 21 for Maven and CI.
 5. Record baseline pass/fail/skip counts and runtime.
 
 ## Phase 1: the pilot consumer pilot

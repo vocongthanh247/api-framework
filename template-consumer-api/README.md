@@ -1,6 +1,6 @@
 # API Consumer Template
 
-Starter project độc lập để tạo repository kiểm thử API mới bằng Java 17, Maven và TestNG. Template dùng các artifact từ API Framework; không chứa source framework hay nghiệp vụ của một sản phẩm cụ thể. Có ví dụ test data CSV và một kiểm tra JDBC tùy chọn; phần DB mặc định không chạy.
+Starter project độc lập để tạo repository kiểm thử API mới bằng Java 21, Maven và TestNG. Template dùng các artifact từ API Framework; không chứa source framework hay nghiệp vụ của một sản phẩm cụ thể. Có ví dụ test data CSV và một kiểm tra JDBC tùy chọn; phần DB mặc định không chạy.
 
 ## Phân chia trách nhiệm
 

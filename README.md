@@ -3,7 +3,7 @@
 
 > Maven namespace migration: this source tree now uses `vn.ots.qc.api`. Existing published artifacts under `vn.ots.qc` are not relocated; consumers must update their dependency group IDs when using a package published from this source state.
 
-Framework Java 17 dùng chung cho API test automation. Framework cung cấp transport, config có kiểu, authentication hooks, retry an toàn, redaction, test lifecycle, cleanup và trace. Endpoint, DTO, credential, test data và nghiệp vụ thuộc về repository consumer.
+Framework Java 21 dùng chung cho API test automation. Framework cung cấp transport, config có kiểu, authentication hooks, retry an toàn, redaction, test lifecycle, cleanup và trace. Endpoint, DTO, credential, test data và nghiệp vụ thuộc về repository consumer.
 
 Quy tắc tổ chức source dùng chung với các framework automation khác nằm trong [Framework Source Layout](docs/framework-source-layout.md). Source Java vẫn tuân thủ source roots chuẩn của từng Maven module.
 
@@ -62,7 +62,7 @@ CompletableFuture<ApiResponse> pending = client.executeAsync(ApiRequest.get("hrm
 
 ## Build và kiểm thử framework
 
-Yêu cầu JDK 17. Tại root framework:
+Yêu cầu JDK 21. Tại root framework:
 
 ~~~bash
 ./mvnw clean verify
